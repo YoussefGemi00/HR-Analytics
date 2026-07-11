@@ -132,7 +132,11 @@ It focuses on answering the key business questions through five analytical views
 > *(Replace the image path with your dashboard screenshot.)*
 
 ```md
-![HR Dashboard](Images/HR_Dashboard.png)
+### Dashboard Overview
+![HR Dashboard Overview](Overview.png)
+
+### Insights & Recommendations
+![HR Dashboard Insights](insights&recommendations%20.png)
 ```
 
 ---
