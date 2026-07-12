@@ -200,9 +200,8 @@ A high attrition rate in a business-critical department increases recruitment co
 
 ## 📊 Visualization
 
-```md
-![Employees by Age Group](Images/Age_Group.png)
-```
+<img width="480" height="292" alt="image" src="https://github.com/user-attachments/assets/8746a521-d63c-47b0-b841-69438feda4d2" />
+
 
 ---
 
