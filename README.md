@@ -155,7 +155,8 @@ The following sections present each business question along with the visualizati
 
 ## 📊 Visualization
 
-<img width="462" height="300" alt="image" src="https://github.com/user-attachments/assets/c450265b-a51e-4c49-9cf8-cca3e0400a7c" />
+<img width="462" height="300" alt="first" src="https://github.com/user-attachments/assets/cff66c0a-86e1-4055-91fe-01bcd5b71055" />
+
 
 
 ---
