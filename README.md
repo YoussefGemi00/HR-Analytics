@@ -244,9 +244,8 @@ Since most employees belong to the 25–44 age range, retention strategies targe
 
 ## 📊 Visualization
 
-```md
-![Education Field Attrition](Images/Education_Field.png)
-```
+<img width="405" height="282" alt="image" src="https://github.com/user-attachments/assets/93125d98-7c5a-40b4-8140-828dc34a015b" />
+
 
 ---
 
@@ -289,9 +288,8 @@ High turnover among specialized employees can make recruitment more difficult, i
 
 ## 📊 Visualization
 
-```md
-![Gender and Age Attrition](Images/Gender_Age.png)
-```
+<img width="988" height="282" alt="image" src="https://github.com/user-attachments/assets/57016526-9605-402c-9450-77a1e434054b" />
+
 
 ---
 
@@ -334,9 +332,8 @@ Applying the same retention strategy to every employee group is unlikely to be e
 
 ## 📊 Visualization
 
-```md
-![Job Satisfaction](Images/Job_Satisfaction.png)
-```
+<img width="462" height="307" alt="image" src="https://github.com/user-attachments/assets/805a948e-50d2-41f0-a49c-53827be834be" />
+
 
 ---
 
