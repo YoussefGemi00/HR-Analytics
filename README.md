@@ -155,9 +155,8 @@ The following sections present each business question along with the visualizati
 
 ## 📊 Visualization
 
-```md
-![Department-wise Attrition](Images/Department_Attrition.png)
-```
+<img width="462" height="300" alt="image" src="https://github.com/user-attachments/assets/c450265b-a51e-4c49-9cf8-cca3e0400a7c" />
+
 
 ---
 
